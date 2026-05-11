@@ -25,7 +25,7 @@ func NewCommand(clientId docker.DockerClientId) *cobra.Command {
 	cmd := &cobra.Command{
 		Use:                   "image",
 		DisableFlagsInUseLine: true,
-		Short:                 "Perform MySQL tasks for an environment",
+		Short:                 "Manage the lifecycle of MySQL images",
 		Long:                  cmdLong,
 		Example:               cmdExample,
 	}
